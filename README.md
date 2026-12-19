@@ -1,1 +1,0 @@
-# bootstrap_ecommerce_application
